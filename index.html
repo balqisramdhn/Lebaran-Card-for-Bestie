@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lebaran Card for Bestie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Audio Player -->
+    <audio id="audioLebaran" loop>
+        <source src="monolog.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="header">
+        <h1>🌙 Minal Aidzin Yahh ── .✦ Scopiii! 🌙</h1>
+        <p>Klik fotonya, ada pesan tersembunyi & musik buatmu!</p>
+    </div>
+
+    <div class="marquee-container">
+        <div class="photo-track" id="track">
+            <!-- Kartu 1: Ucapan -->
+            <div class="card msg-card" onclick="openCard('Minal Aidin Wal Faizin, Mohon Maaf Lahir & Batin!🙏 Permintaan maafku tulus kok, ehehe')">
+                <div class="msg-box">
+                    <h2>Happy Eid Mubarak!</h2>
+                    <p>Klik pelan-pelan yah, isinya manis kok.</p>
+                </div>
+            </div>
+            <!-- Kartu 2: Foto Teman -->
+            <div class="card" onclick="openCard('Makasihh yah udah jadi manusia favorit yang selalu bikin hari-hariku jadi rame dan seru!🥰')">
+                <img src="kamu 1.jpeg" alt="Bestie">
+                <span> Aku berharap senyuman mahal ini akan terus ada𖹭𖹭</span>
+            </div>
+            
+            <!-- Kartu 3: Foto Teman -->
+            <div class="card" onclick="openCard('Terimakasihhh udah jadi rumah kecil buat cerita-cerita yang nggak bisa aku simpan sendiri 🙌')">
+                <img src="kamu 2.jpeg" alt="Bareng">
+                <span>Foto randomnya lucu bgt 🎀</span>
+            </div>
+
+             <!-- Kartu 4: Foto Bareng -->
+            <div class="card" onclick="openCard('Cantik? iya. Baik? iya. Lucu? iya. Beruntung kah aku kenal kamu? Banget.🙌')">
+                <img src="foto 1.jpeg" alt="Bareng">
+                <span>Bareng terus yah!🤜🤛</span>
+            </div>
+
+             <!-- Kartu 5: Foto Bareng -->
+            <div class="card" onclick="openCard('Kalau aku diminta untuk ngulang beberapa momen indah, salah satunya pasti yang ada kamu di dalamnya.')">
+                <img src="foto 2.jpeg" alt="Bareng">
+                <span>Jangan bosen-bosen yah!😉</span>
+            </div>
+            
+             <!-- Kartu 6: Foto Bareng -->
+            <div class="card" onclick="openCard('Maaf yah kalau selama ini aku lebih sering bikin kesel daripada bikin tenang, tapi percayalah aku tetap selalu ada.')">
+                <img src="foto 3.jpeg" alt="Bareng">
+                <span>There are times when we are not good, right?️💐</span>
+            </div>
+
+             <!-- Kartu 7: Foto Bareng -->
+            <div class="card" onclick="openCard('Mungkin aku ngga selalu pinter buat nunjukin, tapi kehilangan momen-momen sama kamu itu termasuk hal yang paling aku takutkan.ッ')">
+                <img src="foto 4.jpg" alt="Bareng">
+                <span>Aku minta untuk tetap jaga RUMAH ini yah ❣</span>
+            </div>
+
+             <!-- Kartu 8: Foto Bareng -->
+            <div class="card" onclick="openCard('Kalau suatu saat nanti kita udah sibuk sama dunia masing-masing, semoga kenangan kita tetap jadi alasan buat senyum. Terimakasih udah hadir jadi salah satu orang yang bikin hidup aku lebih berwarna.')">
+                <img src="foto 5.jpeg" alt="Bareng">
+                <span>Thank you for everything!</span>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Popup Pesan -->
+    <div id="overlay" onclick="closeCard()">
+        <div id="popup-content">
+            <p id="popup-text"></p>
+            <small>Klik di mana saja untuk tutup</small>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
